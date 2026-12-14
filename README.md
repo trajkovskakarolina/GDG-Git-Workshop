@@ -82,4 +82,4 @@ Then swap roles.
 
 ---
 
-Prepared by Karolina Trajkovska, teaching assistant for Computer Practicum 1 at UP FAMNIT.
+Prepared by Karolina Trajkovska
